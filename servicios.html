@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Materias de reforzamiento de AVANTIA: matemáticas, lenguaje, ciencias, física y química, con horarios y precios para primaria y secundaria.">
+    <meta name="keywords" content="apoyo escolar, reforzamiento, Plan 3000, Santa Cruz de la Sierra, matemáticas, lenguaje">
+    <meta name="author" content="AVANTIA">
+    <meta name="theme-color" content="#111111">
+    <meta property="og:title" content="Servicios | AVANTIA - Materias, horarios y precios">
+    <meta property="og:description" content="Materias de reforzamiento de AVANTIA: matemáticas, lenguaje, ciencias, física y química, con horarios y precios para primaria y secundaria.">
+    <meta property="og:type" content="website">
+    <title>Servicios | AVANTIA - Materias, horarios y precios</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Modo claro/oscuro: se aplica antes de pintar la página para evitar parpadeos -->
+    <script>
+        try {
+            var t = localStorage.getItem("avantia-tema");
+            if (t) document.documentElement.setAttribute("data-bs-theme", t);
+        } catch (e) {}
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <div class="cabecera-marca">
+        <img src="img/logo.svg" alt="Logotipo de AVANTIA: libro abierto dorado" width="64" height="64">
+        <div>
+            <h1>AVANTIA</h1>
+            <p>Centro de Apoyo Escolar</p>
+        </div>
+        </div>
+        <p class="cabecera-colegio"><img src="img/escudo-solidaridad-55.png" alt="Escudo de la U.E. Solidaridad 55" width="72" height="72"> <span>Unidad Educativa Solidaridad 55</span></p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AVANTIA</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="servicios.html" aria-current="page">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="btnTema" type="button" class="btn btn-outline-warning btn-sm"
+                            aria-label="Cambiar entre modo claro y modo oscuro">🌙 Modo oscuro</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        <section>
+            <h2 class="text-center">Nuestros servicios</h2>
+            <p class="text-center">Ofrecemos apoyo educativo para estudiantes de primaria y secundaria.</p>
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Matemáticas</h3>
+                        <p class="card-text">Refuerzo en operaciones, álgebra y resolución de problemas.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Matemáticas" data-detalle="Ejercicios guiados, repaso de operaciones y álgebra, y práctica de problemas paso a paso según el nivel del estudiante.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Lenguaje y Literatura</h3>
+                        <p class="card-text">Comprensión lectora, gramática y escritura.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Lenguaje y Literatura" data-detalle="Lectura comprensiva, ortografía, gramática y redacción de textos con acompañamiento del docente.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Ciencias Naturales</h3>
+                        <p class="card-text">Apoyo en contenidos de ciencias y naturaleza.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Ciencias Naturales" data-detalle="Explicación de los contenidos de clase, repaso de conceptos y preparación de trabajos y evaluaciones.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Física y Química</h3>
+                        <p class="card-text">Explicación y práctica de contenidos científicos.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Física y Química" data-detalle="Resolución de ejercicios, formulación y comprensión de fenómenos para estudiantes de secundaria.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Apoyo Escolar</h3>
+                        <p class="card-text">Acompañamiento en tareas y actividades escolares.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Apoyo Escolar" data-detalle="Ayuda para organizar y completar las tareas diarias, con seguimiento y hábitos de estudio.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                        <h3 class="card-title">Preparación para Exámenes</h3>
+                        <p class="card-text">Repaso y preparación para evaluaciones académicas.</p>
+                        <button type="button" class="btn btn-sm btn-outline-dark btn-detalle" data-bs-toggle="modal"
+                            data-bs-target="#modalServicio" data-titulo="Preparación para Exámenes" data-detalle="Repaso de contenidos, simulacros de práctica y técnicas de estudio antes de las evaluaciones.">Ver más</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-center">Horarios de atención</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered text-center">
+                    <caption class="visually-hidden">Horarios de atención de AVANTIA</caption>
+                    <thead><tr><th scope="col">Día</th><th scope="col">Horario</th></tr></thead>
+                    <tbody>
+                        <tr><td>Lunes a viernes</td><td>14:30 a 18:30</td></tr>
+                        <tr><td>Sábados</td><td>08:00 a 12:00</td></tr>
+                        <tr><td>Domingos</td><td>Cerrado</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-center">Precios referenciales</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered text-center">
+                    <caption class="visually-hidden">Precios mensuales por materia</caption>
+                    <thead><tr><th scope="col">Nivel</th><th scope="col">Costo mensual por materia</th></tr></thead>
+                    <tbody>
+                        <tr><td>Primaria</td><td>Bs 100</td></tr>
+                        <tr><td>Secundaria</td><td>Bs 120</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <aside class="aviso">
+            <h2>¿Necesitas ayuda para elegir?</h2>
+            <p>Para confirmar precios y cupos, escríbenos al <a href="https://wa.me/59164769615">WhatsApp 64769615</a>.</p>
+        </aside>
+    </main>
+
+    <div class="modal fade" id="modalServicio" tabindex="-1" aria-labelledby="modalServicioTitulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modalServicioTitulo">Servicio</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body" id="modalServicioTexto"></div>
+                <div class="modal-footer">
+                    <a class="btn btn-warning" href="contactos.html">Solicitar información</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <p class="pie-marca">AVANTIA - Centro de Apoyo Escolar</p>
+                <p>Calle 6, Urbanización El Recreo, junto a la U.E. Solidaridad 55 - Primaria,
+                   Plan 3000, Santa Cruz de la Sierra, Bolivia.</p>
+            </div>
+            <div>
+                <p class="pie-marca">Contacto</p>
+                <p>WhatsApp: <a href="https://wa.me/59164769615">64769615</a></p>
+                <p>Correo: <a href="mailto:Solidaridad934@gmail.com">Solidaridad934@gmail.com</a></p>
+            </div>
+            <div>
+                <p class="pie-marca">Horario</p>
+                <p>Lunes a viernes: 14:30 a 18:30</p>
+                <p>Sábados: 08:00 a 12:00</p>
+            </div>
+        </div>
+        <p class="pie-derechos">© 2026 AVANTIA. Proyecto socioformativo - Universidad Privada Domingo Savio.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

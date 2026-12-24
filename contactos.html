@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con AVANTIA: formulario, WhatsApp 64769615, correo y ubicación en la Calle 6, Urb. El Recreo, Plan 3000, Santa Cruz de la Sierra.">
+    <meta name="keywords" content="apoyo escolar, reforzamiento, Plan 3000, Santa Cruz de la Sierra, matemáticas, lenguaje">
+    <meta name="author" content="AVANTIA">
+    <meta name="theme-color" content="#111111">
+    <meta property="og:title" content="Contacto | AVANTIA - Ubicación, teléfono y formulario">
+    <meta property="og:description" content="Contacta con AVANTIA: formulario, WhatsApp 64769615, correo y ubicación en la Calle 6, Urb. El Recreo, Plan 3000, Santa Cruz de la Sierra.">
+    <meta property="og:type" content="website">
+    <title>Contacto | AVANTIA - Ubicación, teléfono y formulario</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Modo claro/oscuro: se aplica antes de pintar la página para evitar parpadeos -->
+    <script>
+        try {
+            var t = localStorage.getItem("avantia-tema");
+            if (t) document.documentElement.setAttribute("data-bs-theme", t);
+        } catch (e) {}
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <div class="cabecera-marca">
+        <img src="img/logo.svg" alt="Logotipo de AVANTIA: libro abierto dorado" width="64" height="64">
+        <div>
+            <h1>AVANTIA</h1>
+            <p>Centro de Apoyo Escolar</p>
+        </div>
+        </div>
+        <p class="cabecera-colegio"><img src="img/escudo-solidaridad-55.png" alt="Escudo de la U.E. Solidaridad 55" width="72" height="72"> <span>Unidad Educativa Solidaridad 55</span></p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AVANTIA</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contactos.html" aria-current="page">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="btnTema" type="button" class="btn btn-outline-warning btn-sm"
+                            aria-label="Cambiar entre modo claro y modo oscuro">🌙 Modo oscuro</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        <section>
+            <h2>Contáctanos</h2>
+            <p>Estamos disponibles para brindarte información sobre nuestros servicios.
+               Al enviar, se abrirá WhatsApp con tu mensaje listo para enviar al centro.</p>
+
+            <form id="formularioContacto" novalidate>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre completo:</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre"
+                        minlength="3" autocomplete="name" required>
+                    <div class="invalid-feedback">Escribe tu nombre (mínimo 3 letras).</div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo electrónico:</label>
+                    <input type="email" class="form-control" id="correo" name="correo"
+                        autocomplete="email" required>
+                    <div class="invalid-feedback">Escribe un correo válido, por ejemplo nombre@correo.com.</div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="telefono" class="form-label">Teléfono:</label>
+                    <input type="tel" class="form-control" id="telefono" name="telefono"
+                        pattern="[0-9]{7,8}" inputmode="numeric" autocomplete="tel" required>
+                    <div class="invalid-feedback">Escribe un número de 7 u 8 dígitos, sin espacios.</div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje:</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5"
+                        minlength="10" required></textarea>
+                    <div class="invalid-feedback">Cuéntanos tu consulta (mínimo 10 caracteres).</div>
+                </div>
+
+                <button type="submit" class="btn btn-warning">Enviar mensaje</button>
+                <div id="resultadoForm" class="mt-3" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Nuestra ubicación</h2>
+            <p><strong>Dirección:</strong> Calle 6, Urbanización El Recreo, junto a la Unidad Educativa
+               Solidaridad 55 - Primaria, Plan 3000, Santa Cruz de la Sierra, Bolivia.</p>
+            <p><a href="https://maps.app.goo.gl/z3GQsbD7TaFUTae1A" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps?q=-17.757838991203855, -63.17495874417672&amp;z=18&amp;output=embed"
+                    title="Ubicación de AVANTIA en Google Maps" allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <aside class="aviso">
+            <h2>Datos de contacto</h2>
+            <ul class="lista-contacto">
+                <li><strong>WhatsApp / Teléfono:</strong> <a href="https://wa.me/59164769615">64769615</a></li>
+                <li><strong>Correo:</strong> <a href="mailto:Solidaridad934@gmail.com">Solidaridad934@gmail.com</a></li>
+                <li><strong>Horario:</strong> lunes a viernes de 14:30 a 18:30 y sábados de 08:00 a 12:00</li>
+            </ul>
+            <h3 class="h5">Redes sociales</h3>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-warning btn-sm" href="redes/facebook_avantia.html" target="_blank" rel="noopener">Facebook</a>
+                <a class="btn btn-warning btn-sm" href="redes/instagram_avantia.html" target="_blank" rel="noopener">Instagram</a>
+                <a class="btn btn-warning btn-sm" href="redes/tiktok_avantia.html" target="_blank" rel="noopener">TikTok</a>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <p class="pie-marca">AVANTIA - Centro de Apoyo Escolar</p>
+                <p>Calle 6, Urbanización El Recreo, junto a la U.E. Solidaridad 55 - Primaria,
+                   Plan 3000, Santa Cruz de la Sierra, Bolivia.</p>
+            </div>
+            <div>
+                <p class="pie-marca">Contacto</p>
+                <p>WhatsApp: <a href="https://wa.me/59164769615">64769615</a></p>
+                <p>Correo: <a href="mailto:Solidaridad934@gmail.com">Solidaridad934@gmail.com</a></p>
+            </div>
+            <div>
+                <p class="pie-marca">Horario</p>
+                <p>Lunes a viernes: 14:30 a 18:30</p>
+                <p>Sábados: 08:00 a 12:00</p>
+            </div>
+        </div>
+        <p class="pie-derechos">© 2026 AVANTIA. Proyecto socioformativo - Universidad Privada Domingo Savio.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la historia, misión, visión, valores y el equipo docente de AVANTIA, centro de apoyo escolar en el Plan 3000.">
+    <meta name="keywords" content="apoyo escolar, reforzamiento, Plan 3000, Santa Cruz de la Sierra, matemáticas, lenguaje">
+    <meta name="author" content="AVANTIA">
+    <meta name="theme-color" content="#111111">
+    <meta property="og:title" content="Nosotros | AVANTIA - Misión, visión y equipo docente">
+    <meta property="og:description" content="Conoce la historia, misión, visión, valores y el equipo docente de AVANTIA, centro de apoyo escolar en el Plan 3000.">
+    <meta property="og:type" content="website">
+    <title>Nosotros | AVANTIA - Misión, visión y equipo docente</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Modo claro/oscuro: se aplica antes de pintar la página para evitar parpadeos -->
+    <script>
+        try {
+            var t = localStorage.getItem("avantia-tema");
+            if (t) document.documentElement.setAttribute("data-bs-theme", t);
+        } catch (e) {}
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <div class="cabecera-marca">
+        <img src="img/logo.svg" alt="Logotipo de AVANTIA: libro abierto dorado" width="64" height="64">
+        <div>
+            <h1>AVANTIA</h1>
+            <p>Centro de Apoyo Escolar</p>
+        </div>
+        </div>
+        <p class="cabecera-colegio"><img src="img/escudo-solidaridad-55.png" alt="Escudo de la U.E. Solidaridad 55" width="72" height="72"> <span>Unidad Educativa Solidaridad 55</span></p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AVANTIA</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html" aria-current="page">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="btnTema" type="button" class="btn btn-outline-warning btn-sm"
+                            aria-label="Cambiar entre modo claro y modo oscuro">🌙 Modo oscuro</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        <section>
+            <h2>Sobre AVANTIA</h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-7">
+                    <p>AVANTIA es un centro de apoyo escolar ubicado en la Calle 6, Urbanización El Recreo,
+                       junto a la Unidad Educativa Solidaridad 55 - Primaria, en el Plan 3000 de Santa Cruz de la Sierra.</p>
+                    <p>Nuestro propósito es fortalecer el aprendizaje de estudiantes de primaria y secundaria.</p>
+                </div>
+                <div class="col-md-5">
+                    <figure class="m-0">
+                        <img class="img-fluid rounded foto-entorno" src="img/entrada-colegio.jpg" width="415" height="739" loading="lazy"
+                             alt="Entrada de la Unidad Educativa Solidaridad 55, junto al centro AVANTIA, con estudiantes en la escalinata">
+                        <figcaption>Nuestro entorno: junto a la U.E. Solidaridad 55.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Historia y propósito</h2>
+            <p>AVANTIA nace en el Plan 3000 por la necesidad de ofrecer a los estudiantes del barrio un espacio cercano,
+               ordenado y confiable donde reforzar sus materias y resolver sus dudas, con el acompañamiento de docentes comprometidos.</p>
+        </section>
+
+        <section>
+            <h2>Historia del Colegio Solidaridad 55</h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-auto text-center">
+                    <img src="img/escudo-solidaridad-55.png" width="225" height="225" style="max-width:160px;height:auto" loading="lazy"
+                         alt="Escudo de la Unidad Educativa Solidaridad 55, fundada en 2002">
+                </div>
+                <div class="col-md">
+                    <p>La Unidad Educativa Solidaridad 55, vecina de AVANTIA, está en la zona de El Recreo, Plan 3000.
+                       Nació por iniciativa de vecinos y padres de familia, porque los niños del barrio no tenían
+                       suficientes escuelas donde estudiar.</p>
+                    <ul class="lista-contacto">
+                        <li><strong>18 de febrero de 2002:</strong> se funda el colegio.</li>
+                        <li><strong>Inicio:</strong> comenzó con unos 302 estudiantes y 8 maestros.</li>
+                        <li><strong>Después:</strong> la Junta Escolar, las familias y las autoridades lo consolidaron.</li>
+                        <li><strong>2014:</strong> la placa del edificio registra el Módulo Educativo Municipal.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="duo">
+            <div>
+                <h2>Nuestra misión</h2>
+                <p>Brindar apoyo educativo de calidad para mejorar el aprendizaje y rendimiento académico.</p>
+            </div>
+            <div>
+                <h2>Nuestra visión</h2>
+                <p>Ser un centro de apoyo escolar reconocido por su compromiso con la educación.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Nuestros valores</h2>
+            <ul class="valores">
+                <li>Responsabilidad</li>
+                <li>Respeto</li>
+                <li>Compromiso</li>
+                <li>Excelencia</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Equipo docente</h2>
+            <p>Contamos con docentes comprometidos con el aprendizaje de cada estudiante.</p>
+            <figure class="foto-equipo">
+                <img src="img/equipo-docente.jpg" width="1448" height="976" alt="Foto grupal del equipo docente de AVANTIA">
+                <figcaption>Nuestro equipo docente</figcaption>
+            </figure>
+            <div class="rejilla-docentes">
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-01.jpg" width="400" height="500" loading="lazy" alt="Foto de María Rojas">
+                    <h3>María Rojas</h3>
+                    <p><strong>Matemáticas</strong> · 12 años de experiencia<br>Álgebra y resolución de problemas.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-02.jpg" width="400" height="500" loading="lazy" alt="Foto de Carla Suárez">
+                    <h3>Carla Suárez</h3>
+                    <p><strong>Lenguaje</strong> · 9 años de experiencia<br>Comprensión lectora y redacción.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-03.jpg" width="400" height="500" loading="lazy" alt="Foto de Patricia Vaca">
+                    <h3>Patricia Vaca</h3>
+                    <p><strong>Ciencias Naturales</strong> · 15 años de experiencia<br>Experimentos y apoyo en tareas.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-04.jpg" width="400" height="500" loading="lazy" alt="Foto de Lorena Justiniano">
+                    <h3>Lorena Justiniano</h3>
+                    <p><strong>Inglés</strong> · 7 años de experiencia<br>Vocabulario y conversación básica.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-05.jpg" width="400" height="500" loading="lazy" alt="Foto de Silvia Mendoza">
+                    <h3>Silvia Mendoza</h3>
+                    <p><strong>Ciencias Sociales</strong> · 11 años de experiencia<br>Historia, geografía y cívica.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-06.jpg" width="400" height="500" loading="lazy" alt="Foto de Daniela Ortiz">
+                    <h3>Daniela Ortiz</h3>
+                    <p><strong>Lenguaje</strong> · 5 años de experiencia<br>Comprensión lectora y redacción.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-07.jpg" width="400" height="500" loading="lazy" alt="Foto de Roxana Gutiérrez">
+                    <h3>Roxana Gutiérrez</h3>
+                    <p><strong>Matemáticas</strong> · 10 años de experiencia<br>Álgebra y resolución de problemas.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-08.jpg" width="400" height="500" loading="lazy" alt="Foto de Verónica Salvatierra">
+                    <h3>Verónica Salvatierra</h3>
+                    <p><strong>Apoyo en primaria</strong> · 8 años de experiencia<br>Tareas y hábitos de estudio.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-09.jpg" width="400" height="500" loading="lazy" alt="Foto de Mónica Céspedes">
+                    <h3>Mónica Céspedes</h3>
+                    <p><strong>Física</strong> · 14 años de experiencia<br>Movimiento, fuerzas y energía.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-10.jpg" width="400" height="500" loading="lazy" alt="Foto de Gabriela Montaño">
+                    <h3>Gabriela Montaño</h3>
+                    <p><strong>Química</strong> · 13 años de experiencia<br>Materia, fórmulas y reacciones.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-11.jpg" width="400" height="500" loading="lazy" alt="Foto de Paola Arteaga">
+                    <h3>Paola Arteaga</h3>
+                    <p><strong>Apoyo en primaria</strong> · 4 años de experiencia<br>Lectura y escritura inicial.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-12.jpg" width="400" height="500" loading="lazy" alt="Foto de Sandra Peña">
+                    <h3>Sandra Peña</h3>
+                    <p><strong>Orientación escolar</strong> · 16 años de experiencia<br>Organización y técnicas de estudio.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-13.jpg" width="400" height="500" loading="lazy" alt="Foto de Julia Flores">
+                    <h3>Julia Flores</h3>
+                    <p><strong>Ciencias Naturales</strong> · 6 años de experiencia<br>Experimentos y apoyo en tareas.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-14.jpg" width="400" height="500" loading="lazy" alt="Foto de Norma Chávez">
+                    <h3>Norma Chávez</h3>
+                    <p><strong>Matemáticas</strong> · 9 años de experiencia<br>Álgebra y resolución de problemas.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-15.jpg" width="400" height="500" loading="lazy" alt="Foto de Carlos Ribera">
+                    <h3>Carlos Ribera</h3>
+                    <p><strong>Computación</strong> · 8 años de experiencia<br>Ofimática y herramientas digitales.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-16.jpg" width="400" height="500" loading="lazy" alt="Foto de Jorge Aguilera">
+                    <h3>Jorge Aguilera</h3>
+                    <p><strong>Física</strong> · 11 años de experiencia<br>Preparación de exámenes.</p>
+                </article>
+                <article class="docente">
+                    <img class="foto-docente" src="img/docente-17.jpg" width="400" height="500" loading="lazy" alt="Foto de Luis Barba">
+                    <h3>Luis Barba</h3>
+                    <p><strong>Matemáticas</strong> · 13 años de experiencia<br>Álgebra y resolución de problemas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Galería del centro</h2>
+            <div class="galeria">
+                <figure>
+                    <img src="img/entrada-colegio.jpg" width="415" height="739" loading="lazy" alt="Entrada de la Unidad Educativa Solidaridad 55 vista desde la calle">
+                    <figcaption>Entrada del colegio vecino</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/colegio-fachada.jpg" width="680" height="382" loading="lazy" alt="Fachada del Módulo Educativo Municipal Solidaridad 55">
+                    <figcaption>Fachada del colegio vecino</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/colegio-frente.jpg" width="548" height="364" loading="lazy" alt="Frente del Módulo Educativo Municipal Solidaridad 55 con la escalinata de ingreso">
+                    <figcaption>Frente del colegio vecino</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/colegio-patio.jpg" width="768" height="516" loading="lazy" alt="Patio y aulas del Módulo Educativo Municipal Solidaridad 55">
+                    <figcaption>Patio y aulas del colegio vecino</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/aula-1.jpg" loading="lazy" alt="Estudiantes en el aula">
+                    <figcaption>Estudiantes en el aula</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/aula-2.jpg" loading="lazy" alt="Grupo con sus cuadernos">
+                    <figcaption>Grupo con sus cuadernos</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/aula-3.jpg" loading="lazy" alt="Grupo frente a la pizarra">
+                    <figcaption>Grupo frente a la pizarra</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/evento.jpg" loading="lazy" alt="Celebración del Día del Maestro">
+                    <figcaption>Celebración del Día del Maestro</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/patio-acto.jpg" loading="lazy" alt="Acto en el patio">
+                    <figcaption>Acto en el patio</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/escaleras.jpg" loading="lazy" alt="Escaleras y patio techado">
+                    <figcaption>Escaleras y patio techado</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <aside class="aviso">
+            <h2>¿Quieres conocernos?</h2>
+            <p>Visítanos en la Calle 6, Urbanización El Recreo, o <a href="contactos.html">contáctanos aquí</a>.</p>
+        </aside>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <p class="pie-marca">AVANTIA - Centro de Apoyo Escolar</p>
+                <p>Calle 6, Urbanización El Recreo, junto a la U.E. Solidaridad 55 - Primaria,
+                   Plan 3000, Santa Cruz de la Sierra, Bolivia.</p>
+            </div>
+            <div>
+                <p class="pie-marca">Contacto</p>
+                <p>WhatsApp: <a href="https://wa.me/59164769615">64769615</a></p>
+                <p>Correo: <a href="mailto:Solidaridad934@gmail.com">Solidaridad934@gmail.com</a></p>
+            </div>
+            <div>
+                <p class="pie-marca">Horario</p>
+                <p>Lunes a viernes: 14:30 a 18:30</p>
+                <p>Sábados: 08:00 a 12:00</p>
+            </div>
+        </div>
+        <p class="pie-derechos">© 2026 AVANTIA. Proyecto socioformativo - Universidad Privada Domingo Savio.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

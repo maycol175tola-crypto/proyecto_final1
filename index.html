@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AVANTIA es un centro de apoyo escolar en el Plan 3000, Santa Cruz de la Sierra: reforzamiento en matemáticas, lenguaje, ciencias, física y química.">
+    <meta name="keywords" content="apoyo escolar, reforzamiento, Plan 3000, Santa Cruz de la Sierra, matemáticas, lenguaje">
+    <meta name="author" content="AVANTIA">
+    <meta name="theme-color" content="#111111">
+    <meta property="og:title" content="AVANTIA | Centro de Apoyo Escolar en el Plan 3000, Santa Cruz">
+    <meta property="og:description" content="AVANTIA es un centro de apoyo escolar en el Plan 3000, Santa Cruz de la Sierra: reforzamiento en matemáticas, lenguaje, ciencias, física y química.">
+    <meta property="og:type" content="website">
+    <title>AVANTIA | Centro de Apoyo Escolar en el Plan 3000, Santa Cruz</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Modo claro/oscuro: se aplica antes de pintar la página para evitar parpadeos -->
+    <script>
+        try {
+            var t = localStorage.getItem("avantia-tema");
+            if (t) document.documentElement.setAttribute("data-bs-theme", t);
+        } catch (e) {}
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <div class="cabecera-marca">
+        <img src="img/logo.svg" alt="Logotipo de AVANTIA: libro abierto dorado" width="64" height="64">
+        <div>
+            <h1>AVANTIA</h1>
+            <p>Centro de Apoyo Escolar</p>
+        </div>
+        </div>
+        <p class="cabecera-colegio"><img src="img/escudo-solidaridad-55.png" alt="Escudo de la U.E. Solidaridad 55" width="72" height="72"> <span>Unidad Educativa Solidaridad 55</span></p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AVANTIA</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="btnTema" type="button" class="btn btn-outline-warning btn-sm"
+                            aria-label="Cambiar entre modo claro y modo oscuro">🌙 Modo oscuro</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        <section class="hero text-center">
+            <h2>Bienvenidos a AVANTIA</h2>
+            <h3>Educación y aprendizaje de calidad</h3>
+            <p>Fortalecemos el aprendizaje de estudiantes de primaria y secundaria con
+               acompañamiento personalizado, cerca de tu casa en el Plan 3000.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a class="btn btn-warning" href="servicios.html">Conoce nuestros servicios</a>
+                <a class="btn btn-outline-light" href="https://wa.me/59164769615">Escríbenos por WhatsApp</a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-center">Nuestros servicios</h2>
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-3"><article class="h-100"><h3>Matemáticas</h3><p>Refuerzo y acompañamiento académico.</p></article></div>
+                <div class="col-md-6 col-lg-3"><article class="h-100"><h3>Lenguaje</h3><p>Comprensión lectora y escritura.</p></article></div>
+                <div class="col-md-6 col-lg-3"><article class="h-100"><h3>Ciencias Naturales</h3><p>Apoyo en contenidos científicos.</p></article></div>
+                <div class="col-md-6 col-lg-3"><article class="h-100"><h3>Física y Química</h3><p>Reforzamiento de materias.</p></article></div>
+            </div>
+            <p class="text-center mt-4 mb-0"><a class="btn btn-warning" href="servicios.html">Ver horarios y precios</a></p>
+        </section>
+
+        <section>
+            <h2 class="text-center">Conoce AVANTIA en video</h2>
+            <p class="text-center">Presentación del centro y de cómo trabajamos con los estudiantes.</p>
+            <div class="ratio ratio-16x9 video-caja">
+                <video controls preload="none" poster="img/aula-3.jpg">
+                    <source src="video/presentacion.mp4" type="video/mp4">
+                    Tu navegador no admite video HTML5.
+                </video>
+            </div>
+        </section>
+
+        <section class="bloque-oscuro">
+            <h2 class="text-center">Testimonios de ejemplo</h2>
+            <div id="carruselTestimonios" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carruselTestimonios" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonio 1"></button>
+                    <button type="button" data-bs-target="#carruselTestimonios" data-bs-slide-to="1" aria-label="Testimonio 2"></button>
+                    <button type="button" data-bs-target="#carruselTestimonios" data-bs-slide-to="2" aria-label="Testimonio 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <blockquote class="testimonio">
+                            <p>Mi hijo mejoró en matemáticas y ahora hace sus tareas con confianza.</p>
+                            <footer>— Madre de familia, Plan 3000</footer>
+                        </blockquote>
+                    </div>
+                    <div class="carousel-item">
+                        <blockquote class="testimonio">
+                            <p>Los profesores explican con paciencia y los horarios nos sirven mucho.</p>
+                            <footer>— Padre de familia, Urb. El Recreo</footer>
+                        </blockquote>
+                    </div>
+                    <div class="carousel-item">
+                        <blockquote class="testimonio">
+                            <p>Me ayudaron a prepararme para mis exámenes de física y química.</p>
+                            <footer>— Estudiante de secundaria</footer>
+                        </blockquote>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselTestimonios" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselTestimonios" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <aside class="aviso">
+            <h2>Inscripciones abiertas</h2>
+            <p>Atendemos de lunes a viernes de 14:30 a 18:30 y sábados de 08:00 a 12:00.
+               Escríbenos al <a href="https://wa.me/59164769615">WhatsApp 64769615</a> y reserva el cupo de tu hijo.</p>
+        </aside>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <p class="pie-marca">AVANTIA - Centro de Apoyo Escolar</p>
+                <p>Calle 6, Urbanización El Recreo, junto a la U.E. Solidaridad 55 - Primaria,
+                   Plan 3000, Santa Cruz de la Sierra, Bolivia.</p>
+            </div>
+            <div>
+                <p class="pie-marca">Contacto</p>
+                <p>WhatsApp: <a href="https://wa.me/59164769615">64769615</a></p>
+                <p>Correo: <a href="mailto:Solidaridad934@gmail.com">Solidaridad934@gmail.com</a></p>
+            </div>
+            <div>
+                <p class="pie-marca">Horario</p>
+                <p>Lunes a viernes: 14:30 a 18:30</p>
+                <p>Sábados: 08:00 a 12:00</p>
+            </div>
+        </div>
+        <p class="pie-derechos">© 2026 AVANTIA. Proyecto socioformativo - Universidad Privada Domingo Savio.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
